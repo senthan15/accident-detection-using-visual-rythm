@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Data and Outputs
+data/processed/
+data/outputs/
+data/raw_videos/
+
+# Model weights
+*.pt
+
+# IDEs
+.vscode/
+.idea/
